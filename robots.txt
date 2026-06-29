@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karthikp-mac.github.io/KarthikP-Mac/sitemap.xml
